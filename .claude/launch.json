@@ -1,0 +1,27 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "remotion-studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview",
+        "--",
+        "video 1"
+      ],
+      "port": 4000
+    },
+    {
+      "name": "dreamevent-preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview",
+        "--",
+        "03_cualquier_motivo_merece_una_gran_celebracion_2"
+      ],
+      "port": 4000
+    }
+  ]
+}
